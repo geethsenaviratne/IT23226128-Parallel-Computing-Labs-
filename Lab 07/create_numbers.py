@@ -1,5 +1,7 @@
 import random
 
+import utils.transport
+import utils.session
 # Create a CSV file with 10,000 random numbers in vertical format
 with open('numbers.csv', 'w') as f:
     for i in range(10000):
